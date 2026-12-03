@@ -40,6 +40,7 @@ _Tools for recording, editing, and producing video content._
   - [Remotion](https://github.com/remotion-dev/remotion) - Create videos programmatically using React. Popular for automated YouTube content.
 - Browser-Based
   - [Clipchamp](https://clipchamp.com/) - Microsoft's browser editor with stock assets and templates.
+  - [Clipping AI](https://clippingai.org/) - Finds excerpts in interviews and lets creators trim captioned vertical clips by editing the transcript.
   - [Kapwing](https://www.kapwing.com/) - Collaborative online editor with AI features.
   - [OpenCut](https://github.com/OpenCut-app/OpenCut) - Open-source browser-based editor. Files never leave your machine.
   - [VEED.io](https://www.veed.io/) - Browser-based editor with auto-subtitles, AI avatars, and team collaboration.
