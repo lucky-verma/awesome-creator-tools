@@ -70,6 +70,8 @@ _Design tools for thumbnails, channel art, and social graphics._
 
 ## Audio & Podcasting
 
+- [BGMFit](https://bgm.hummo.cc/) - Free, browser-local tool to extend or shorten instrumental BGM to any target length via beat/bar alignment while preserving original audio quality and real endings.
+
 _Recording, editing, hosting, and distribution for podcasters._
 
 - Recording & Editing
