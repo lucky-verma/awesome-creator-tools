@@ -125,6 +125,8 @@ _Schedule, publish, and manage content across platforms._
   - [Postiz](https://github.com/gitroomhq/postiz-app) - Open-source social media scheduler with a built-in design editor and AI content generation. Self-hostable Buffer alternative.
 - Cross-Posting
   - [Repurpose.io](https://repurpose.io/) - Automatically publish to multiple platforms from one upload.
+- Profile Cleanup
+  - [UnReposter](https://unreposter.com/) - Removes your TikTok reposts in bulk. Chrome, iOS, and Android. Free plan available.
 
 ## Analytics & Insights
 
