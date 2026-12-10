@@ -156,6 +156,7 @@ _Turn your audience into income._
   - [Kajabi](https://www.kajabi.com/) - All-in-one for courses, coaching, memberships, and newsletters.
   - [Lemon Squeezy](https://www.lemonsqueezy.com/) - Payments and tax handling for digital products, as merchant of record. Currency support across 130+ countries.
   - [Payhip](https://payhip.com/) - Sell digital products, courses, and memberships. Free plan with no monthly fee.
+  - [Pocketsflow](https://www.pocketsflow.com/) - Sell digital products, memberships and subscriptions, with sales tax handled and no monthly fee.
   - [Teachable](https://www.teachable.com/) - Course platform for selling online classes, coaching, and downloads.
   - [Thinkific](https://www.thinkific.com/) - Course platform with a free plan and no transaction fees on paid tiers.
   - [Whop](https://whop.com/) - Marketplace for digital products, courses, coaching, and memberships.
