@@ -51,6 +51,7 @@ _Tools for recording, editing, and producing video content._
 
 _Design tools for thumbnails, channel art, and social graphics._
 
+  - [500Toolbox Remove Background](https://www.500toolbox.com/tools/image/remove-background) - Removes image backgrounds using on device AI, with a possible server comparison.
 - [Canva](https://www.canva.com/) - Template-based design with YouTube thumbnail presets.
 - [ClipDrop](https://clipdrop.co/) - AI image editing suite with background removal, cleanup, relighting, and uncrop.
 - [Excalidraw](https://github.com/excalidraw/excalidraw) - Hand-drawn style whiteboard for diagrams and explainer visuals. Runs in the browser.
