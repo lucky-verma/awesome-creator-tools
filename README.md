@@ -220,7 +220,6 @@ _Automate parts of your workflow with AI._
   - [WhisperX](https://github.com/m-bain/whisperX) - Word-level subtitle timestamps via forced alignment, plus speaker diarization. Exports SRT, VTT, and ASS.
 - Image & Workflows
   - [ComfyUI](https://github.com/Comfy-Org/ComfyUI) - Node-based workflow editor for AI image and video generation. Supports Flux, Stable Diffusion, and video models.
-  - 
   - [FrameSprite](https://www.framesprite.com/) - AI sprite sheet animation generator with free browser-based slicer and packer tools.
 
 
