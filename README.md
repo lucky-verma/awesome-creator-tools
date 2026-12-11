@@ -26,6 +26,7 @@ _Tools for recording, editing, and producing video content._
 
 - Desktop Editors
   - [CapCut](https://www.capcut.com/) - Free editor from ByteDance with AI captions, templates, and effects. Dominant among short-form creators.
+  - [Cutline Drops](https://cutlinedrops.com/) - Free browser-based 1080p 9:16 viral clip remixer (zero watermark, zero upload), live TikTok/Reels/Shorts view verifier, and 0% creator-fee brand clipping drops.
   - [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/) - Professional editing, color grading, and effects. Free version is genuinely powerful.
   - [HandBrake](https://handbrake.fr/) - Open-source video transcoder. Compress finished exports before upload without a visible quality drop.
   - [Kdenlive](https://kdenlive.org/) - Open-source editor with multi-track timeline and broad format support.
