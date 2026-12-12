@@ -119,6 +119,7 @@ _Schedule, publish, and manage content across platforms._
 
 - Scheduling
   - [Buffer](https://buffer.com/) - Simple scheduling with analytics.
+  - [Chime Scheduler](https://schedule.getchime.co/) - Schedule posts from ChatGPT, Claude or other AI apps. Free, except posts to X.
   - [Later](https://later.com/) - Visual planner, strong on Instagram.
   - [Loomly](https://www.loomly.com/) - Content planning, scheduling, and analytics with team collaboration.
   - [Metricool](https://metricool.com/) - Scheduling, analytics, and ad management across all major platforms. Free tier.
