@@ -89,6 +89,7 @@ _Recording, editing, hosting, and distribution for podcasters._
 - Music & Sound Effects
   - [Epidemic Sound](https://www.epidemicsound.com/) - Royalty-free music and sound effects with direct licensing for creators.
   - [Freesound](https://freesound.org/) - Collaborative library of Creative Commons sound samples, run by Universitat Pompeu Fabra.
+  - [TransposeAny](https://www.transposeany.com) - Free Chrome extension to change key, slow down, see chords and loop songs on YouTube.
   - [Uppbeat](https://uppbeat.io/) - Curated royalty-free music with a generous free tier.
 - Enhancement
   - [Adobe Podcast](https://podcast.adobe.com/) - AI-powered noise removal and enhancement.
