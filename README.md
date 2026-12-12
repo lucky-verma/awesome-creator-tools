@@ -258,6 +258,7 @@ _Stay organized and ship more content._
 - [Notion](https://www.notion.com/) - Docs, databases, and project management.
 - [Obsidian](https://obsidian.md/) - Local-first note-taking with markdown.
 - [Trello](https://trello.com/) - Visual boards for content planning.
+- [YapCam](https://yapcam.cc/teleprompter) - Teleprompter for the browser and iPhone that scrolls with your voice as you read.
 
 ---
 
