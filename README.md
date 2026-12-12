@@ -110,6 +110,7 @@ _Software and tools for Twitch, YouTube Live, and other platforms._
   - [Bitfocus Companion](https://github.com/bitfocus/companion) - Turn a Stream Deck into a professional broadcast controller for a wide range of AV hardware and software.
   - [Nightbot](https://nightbot.tv/) - Cloud chat bot for moderation and commands.
   - [PhantomBot](https://github.com/PhantomBot/PhantomBot) - Self-hosted Twitch bot with extensive customization.
+  - [SpinWheelNames](https://spinwheelnames.com/wheel-of-names) - Free, ad-supported giveaway wheel with weighted odds and a transparent OBS overlay.
   - [Streamer.bot](https://streamer.bot/) - Free stream automation with scripting, 40+ integrations, and multi-platform support.
   - [StreamElements](https://streamelements.com/) - All-in-one streaming toolkit with bot, overlays, and alerts.
 
