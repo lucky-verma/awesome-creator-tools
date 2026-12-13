@@ -245,6 +245,7 @@ _Get found on YouTube and search engines._
 - [RapidTags](https://rapidtags.io/) - Generate optimized YouTube tags from a video title or keyword.
 - [Semrush](https://www.semrush.com/) - Comprehensive keyword research, backlink analysis, and competitive SEO.
 - [Surfer SEO](https://surferseo.com/) - Real-time content scoring and optimization for search rankings.
+- [YToolkit](https://ytoolkit.app/) - Free YouTube channel analyzer, tag generator and creator tools in the browser.
 
 ## Productivity
 
