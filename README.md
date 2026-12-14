@@ -222,7 +222,6 @@ _Automate parts of your workflow with AI._
   - [ComfyUI](https://github.com/Comfy-Org/ComfyUI) - Node-based workflow editor for AI image and video generation. Supports Flux, Stable Diffusion, and video models.
   - [Cotton](https://www.heycotton.app/for/youtubers) - Video ideas from what viewers ask, research with sources, and thumbnails at 1280×720.
 
-
 ## Community & Engagement
 
 _Build and manage your community._
