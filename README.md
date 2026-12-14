@@ -117,6 +117,8 @@ _Software and tools for Twitch, YouTube Live, and other platforms._
 
 _Schedule, publish, and manage content across platforms._
 
+- Caption Tools
+  - [Best IG Captions Caption Generator](https://bestigcaptions.com/instagram-caption-generator/) - Generate Instagram captions by mood, occasion and tone, with hashtag suggestions.
 - Scheduling
   - [Buffer](https://buffer.com/) - Simple scheduling with analytics.
   - [Later](https://later.com/) - Visual planner, strong on Instagram.
