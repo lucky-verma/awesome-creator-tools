@@ -147,6 +147,7 @@ _Turn your audience into income._
 
 - Memberships & Tips
   - [Buy Me a Coffee](https://buymeacoffee.com/) - Simple tip jar and membership platform.
+  - [BuyMeATea](https://buymeatea.online/) - UPI tips and memberships for Indian creators, with OBS stream alerts.
   - [Gumroad](https://gumroad.com/) - Sell digital products, courses, and memberships.
   - [Ko-fi](https://ko-fi.com/) - Tips, memberships, and a simple shop.
   - [Patreon](https://www.patreon.com/) - The original membership platform for recurring fan support and exclusive content.
