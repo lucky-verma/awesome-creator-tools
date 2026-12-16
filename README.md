@@ -197,6 +197,7 @@ _Automate parts of your workflow with AI._
   - [Clips Kitty](https://github.com/ColinGPT9/clips-studio) - Open-source app that turns long videos and streams into captioned vertical clips on your own PC.
   - [HeyGen](https://www.heygen.com/) - AI avatar videos and video translation with lip-sync dubbing.
   - [Kling AI](https://kling.ai/) - Text-to-video with camera movement control, lip sync, and motion effects. Daily free credits.
+  - [Magic Hour Lip Sync](https://magichour.ai/products/lip-sync) - Syncs a talking-head clip to your own audio in the browser.
   - [Opus Clip](https://www.opus.pro/) - Turns long videos into short clips with AI highlight detection and virality scoring. Free tier available.
   - [Pika](https://pika.art/) - AI video generation with expression sync and audio-reactive animation.
   - [Runway](https://runwayml.com/) - Text-to-video and image-to-video generation. Used in professional film production.
