@@ -94,7 +94,8 @@ _Recording, editing, hosting, and distribution for podcasters._
   - [Adobe Podcast](https://podcast.adobe.com/) - AI-powered noise removal and enhancement.
   - [Auphonic](https://auphonic.com/) - Automatic leveling and loudness normalization.
   - [Spleeter](https://github.com/deezer/spleeter) - Deezer's audio stem separator. Splits songs into vocals, drums, bass, and more.
-  - [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui) - Isolate vocals from music using deep learning. Desktop GUI included.
+  - [UMD LUFS Normalizer](https://umd.designoasisco.com/audio-lufs-normalizer) - Normalizes audio loudness to LUFS targets locally in the browser, free, no uploads.
+    - [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui) - Isolate vocals from music using deep learning. Desktop GUI included.
 
 ## Live Streaming
 
