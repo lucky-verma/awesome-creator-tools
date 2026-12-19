@@ -255,6 +255,7 @@ _Stay organized and ship more content._
 - [Celtx](https://www.celtx.com/) - Script writing with storyboards and production planning. Free plan available.
 - [ClickUp](https://clickup.com/) - All-in-one project management with docs, calendars, and AI automation.
 - [Eagle](https://eagle.cool/) - Desktop app for organizing visual assets with color search and tagging. One-time purchase.
+- [GoScript Online Teleprompter](https://getgoscript.com/online-teleprompter) - Free browser teleprompter with WPM speed control, mirror mode, and QR handoff.
 - [Notion](https://www.notion.com/) - Docs, databases, and project management.
 - [Obsidian](https://obsidian.md/) - Local-first note-taking with markdown.
 - [Trello](https://trello.com/) - Visual boards for content planning.
