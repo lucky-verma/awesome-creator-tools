@@ -119,7 +119,7 @@ _Schedule, publish, and manage content across platforms._
 
 - Scheduling
   - [Buffer](https://buffer.com/) - Simple scheduling with analytics.
-  - [Chime Scheduler](https://schedule.getchime.co/) - Schedule posts from ChatGPT, Claude or other AI apps. Free, except posts to X.
+  - [Chime Scheduler](https://schedule.getchime.co/networks/instagram?utm_source=gh-lucky-verma-awesome-creator-tools&utm_medium=directory&utm_campaign=scheduler_listings) - Schedule posts to Instagram, Facebook Pages, Threads, YouTube and 14 more networks from ChatGPT, Claude or other AI apps. Free, except X posts (5 cents each).
   - [Later](https://later.com/) - Visual planner, strong on Instagram.
   - [Loomly](https://www.loomly.com/) - Content planning, scheduling, and analytics with team collaboration.
   - [Metricool](https://metricool.com/) - Scheduling, analytics, and ad management across all major platforms. Free tier.
