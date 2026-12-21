@@ -200,6 +200,7 @@ _Automate parts of your workflow with AI._
   - [Opus Clip](https://www.opus.pro/) - Turns long videos into short clips with AI highlight detection and virality scoring. Free tier available.
   - [Pika](https://pika.art/) - AI video generation with expression sync and audio-reactive animation.
   - [Runway](https://runwayml.com/) - Text-to-video and image-to-video generation. Used in professional film production.
+  - [SPclips](https://spclips.com/) - Turns Twitch and Kick clips into captioned vertical videos in the browser.
   - [VideoLingo](https://github.com/Huanshere/VideoLingo) - AI translation and dubbing for videos.
   - [Wan](https://github.com/Wan-Video/Wan2.2) - Open-source video generation (Apache 2.0). Text-to-video, image-to-video, even speech-to-video for digital humans.
 - Voice
