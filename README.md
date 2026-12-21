@@ -43,6 +43,7 @@ _Tools for recording, editing, and producing video content._
   - [Kapwing](https://www.kapwing.com/) - Collaborative online editor with AI features.
   - [OpenCut](https://github.com/OpenCut-app/OpenCut) - Open-source browser-based editor. Files never leave your machine.
   - [VEED.io](https://www.veed.io/) - Browser-based editor with auto-subtitles, AI avatars, and team collaboration.
+  - [VideoClipper](https://videoclipper.co/) - Ad-free, watermark-free browser clipper for exact timestamp cuts from YouTube, Twitch clips/VODs, and Kick clips. 1 free 720p MP4 clip/day with no signup.
 - Screen Recording
   - [Cap](https://github.com/CapSoftware/Cap) - Open-source Loom alternative for recording, editing, and sharing videos. Self-hostable.
   - [ShareX](https://github.com/ShareX/ShareX) - Windows screen capture and recording with annotation, workflows, and upload automation.
