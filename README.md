@@ -59,6 +59,8 @@ _Design tools for thumbnails, channel art, and social graphics._
 - [Photopea](https://www.photopea.com/) - Free Photoshop alternative that runs in browser. No account needed.
 - [rembg](https://github.com/danielgatis/rembg) - Local background removal from the command line or Python. No upload, no per-image cost.
 - [Remove.bg](https://www.remove.bg/) - AI background removal for thumbnails.
+- [Pexels](https://www.pexels.com/) - Free stock photos and videos for thumbnails and B-roll. No attribution required.
+- [Pixabay](https://pixabay.com/) - Free stock photos, videos, and music for creators.
 - [Unsplash](https://unsplash.com/) - Beautiful free stock photos, no attribution required.
 - [Upscayl](https://github.com/upscayl/upscayl) - AI image upscaler that runs locally. Rescues low-resolution stills for thumbnails.
 - AI Image Generation
@@ -105,6 +107,7 @@ _Software and tools for Twitch, YouTube Live, and other platforms._
   - [OBS Studio](https://obsproject.com/) - The standard for streaming. Open-source, extensible, free.
   - [Owncast](https://github.com/owncast/owncast) - Self-hosted live streaming server with built-in chat and Fediverse integration.
   - [Streamlabs](https://streamlabs.com/) - OBS fork with built-in alerts, overlays, and themes.
+  - [StreamYard](https://streamyard.com/) - Browser-based live streaming studio with guest invites and multi-platform streaming.
   - [VDO.Ninja](https://vdo.ninja/) - Bring remote guests into your stream without downloads.
 - Bots & Automation
   - [Bitfocus Companion](https://github.com/bitfocus/companion) - Turn a Stream Deck into a professional broadcast controller for a wide range of AV hardware and software.
