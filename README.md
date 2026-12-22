@@ -112,6 +112,7 @@ _Software and tools for Twitch, YouTube Live, and other platforms._
   - [PhantomBot](https://github.com/PhantomBot/PhantomBot) - Self-hosted Twitch bot with extensive customization.
   - [Streamer.bot](https://streamer.bot/) - Free stream automation with scripting, 40+ integrations, and multi-platform support.
   - [StreamElements](https://streamelements.com/) - All-in-one streaming toolkit with bot, overlays, and alerts.
+  - [TokElements](https://tokelements.com/) - Browser-based TikTok LIVE overlays, gift alerts, AI custom widgets, TTS, and interactive games for OBS and TikTok LIVE Studio. Free tier.
 
 ## Social Media Management
 
