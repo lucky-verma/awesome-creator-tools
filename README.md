@@ -150,6 +150,7 @@ _Turn your audience into income._
   - [Gumroad](https://gumroad.com/) - Sell digital products, courses, and memberships.
   - [Ko-fi](https://ko-fi.com/) - Tips, memberships, and a simple shop.
   - [Patreon](https://www.patreon.com/) - The original membership platform for recurring fan support and exclusive content.
+  - [Prosper Social](https://prosper-social.com/) - Tips, paid subscriptions, newsletters, and podcasts from one account. In French.
 - Courses & Products
   - [CourseLit](https://github.com/codelitdev/courselit) - Open-source course platform with Stripe payments. Self-hosted Teachable alternative.
   - [Fourthwall](https://fourthwall.com/) - Merch, storefronts, and memberships with no upfront cost or minimums.
