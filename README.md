@@ -35,6 +35,7 @@ _Tools for recording, editing, and producing video content._
 - Programmatic Video
   - [Auto-Editor](https://github.com/WyattBlue/auto-editor) - Automatically removes silence from videos. Great for podcasts and talking-head content.
   - [Editly](https://github.com/mifi/editly) - Create videos programmatically via JSON. Useful for templated content.
+  - [aiclip](https://clippingaifree.com/) - Free browser-local video clipper for MP4/WebM/MOV to 9:16/1:1/16:9 using Web Audio RMS loudness/pause peaks and optional Canvas scene-cut detection, with copy-ready desktop FFmpeg commands and no uploads, signup, or watermark.
   - [FFmpeg](https://ffmpeg.org/) - The backbone of video processing. Handles encoding, transcoding, and streaming.
   - [MoviePy](https://github.com/Zulko/moviepy) - Python library for video editing and compositing.
   - [Remotion](https://github.com/remotion-dev/remotion) - Create videos programmatically using React. Popular for automated YouTube content.
