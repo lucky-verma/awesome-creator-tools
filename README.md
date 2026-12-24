@@ -59,6 +59,7 @@ _Design tools for thumbnails, channel art, and social graphics._
 - [Photopea](https://www.photopea.com/) - Free Photoshop alternative that runs in browser. No account needed.
 - [rembg](https://github.com/danielgatis/rembg) - Local background removal from the command line or Python. No upload, no per-image cost.
 - [Remove.bg](https://www.remove.bg/) - AI background removal for thumbnails.
+- [ThumbnailDownloaderX](https://thumbnaildownloaderx.com/) - Free browser tool to view/download a YouTube thumbnail in every public size (up to 1280×720, JPG/WebP), with original guides on thumbnail sizes, text and copyright.
 - [Unsplash](https://unsplash.com/) - Beautiful free stock photos, no attribution required.
 - [Upscayl](https://github.com/upscayl/upscayl) - AI image upscaler that runs locally. Rescues low-resolution stills for thumbnails.
 - AI Image Generation
