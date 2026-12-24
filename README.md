@@ -149,6 +149,7 @@ _Turn your audience into income._
   - [Buy Me a Coffee](https://buymeacoffee.com/) - Simple tip jar and membership platform.
   - [Gumroad](https://gumroad.com/) - Sell digital products, courses, and memberships.
   - [Ko-fi](https://ko-fi.com/) - Tips, memberships, and a simple shop.
+  - [PayStreamer](https://paystreamer.me/) - UPI tip pages with live OBS alerts and Hindi/Hinglish TTS for Indian streamers.
   - [Patreon](https://www.patreon.com/) - The original membership platform for recurring fan support and exclusive content.
 - Courses & Products
   - [CourseLit](https://github.com/codelitdev/courselit) - Open-source course platform with Stripe payments. Self-hosted Teachable alternative.
