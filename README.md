@@ -147,6 +147,7 @@ _Turn your audience into income._
 
 - Memberships & Tips
   - [Buy Me a Coffee](https://buymeacoffee.com/) - Simple tip jar and membership platform.
+  - [DropATreat](https://dropatreat.com/) - 3% supporter widget for your own site/hosted page (EN/FR/ES); Stripe fees extra.
   - [Gumroad](https://gumroad.com/) - Sell digital products, courses, and memberships.
   - [Ko-fi](https://ko-fi.com/) - Tips, memberships, and a simple shop.
   - [Patreon](https://www.patreon.com/) - The original membership platform for recurring fan support and exclusive content.
