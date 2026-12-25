@@ -104,6 +104,7 @@ _Software and tools for Twitch, YouTube Live, and other platforms._
   - [Meld Studio](https://meldstudio.co/) - Free streaming software with built-in alerts, chat overlay, and multi-streaming. No plugins needed.
   - [OBS Studio](https://obsproject.com/) - The standard for streaming. Open-source, extensible, free.
   - [Owncast](https://github.com/owncast/owncast) - Self-hosted live streaming server with built-in chat and Fediverse integration.
+  - [Padcraft](https://padcraft.shop/) - Design a PS5, PS4 or Xbox controller overlay and show every input live in OBS.
   - [Streamlabs](https://streamlabs.com/) - OBS fork with built-in alerts, overlays, and themes.
   - [VDO.Ninja](https://vdo.ninja/) - Bring remote guests into your stream without downloads.
 - Bots & Automation
