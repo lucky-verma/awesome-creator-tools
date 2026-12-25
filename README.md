@@ -42,7 +42,8 @@ _Tools for recording, editing, and producing video content._
   - [Clipchamp](https://clipchamp.com/) - Microsoft's browser editor with stock assets and templates.
   - [Kapwing](https://www.kapwing.com/) - Collaborative online editor with AI features.
   - [OpenCut](https://github.com/OpenCut-app/OpenCut) - Open-source browser-based editor. Files never leave your machine.
-  - [VEED.io](https://www.veed.io/) - Browser-based editor with auto-subtitles, AI avatars, and team collaboration.
+  - [OpenReel Video](https://freewebapp.pages.dev/openreel-video) - Free browser-based video editor with a multi-track timeline; runs locally, no sign-up or install.
+  -   [VEED.io](https://www.veed.io/) - Browser-based editor with auto-subtitles, AI avatars, and team collaboration.
 - Screen Recording
   - [Cap](https://github.com/CapSoftware/Cap) - Open-source Loom alternative for recording, editing, and sharing videos. Self-hostable.
   - [ShareX](https://github.com/ShareX/ShareX) - Windows screen capture and recording with annotation, workflows, and upload automation.
