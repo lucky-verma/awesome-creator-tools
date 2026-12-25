@@ -258,6 +258,7 @@ _Stay organized and ship more content._
 - [Notion](https://www.notion.com/) - Docs, databases, and project management.
 - [Obsidian](https://obsidian.md/) - Local-first note-taking with markdown.
 - [Trello](https://trello.com/) - Visual boards for content planning.
+- [YouMind](https://youmind.com/) - AI learning and creation workspace to research, script, and organize work for content creators.
 
 ---
 
