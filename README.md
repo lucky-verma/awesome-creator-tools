@@ -112,6 +112,8 @@ _Software and tools for Twitch, YouTube Live, and other platforms._
   - [PhantomBot](https://github.com/PhantomBot/PhantomBot) - Self-hosted Twitch bot with extensive customization.
   - [Streamer.bot](https://streamer.bot/) - Free stream automation with scripting, 40+ integrations, and multi-platform support.
   - [StreamElements](https://streamelements.com/) - All-in-one streaming toolkit with bot, overlays, and alerts.
+- Emotes & Channel Graphics
+  - [EmoteMaker](https://emotemaker.app/) - Browser-local Twitch, Discord, and 7TV emote resizer, background remover, and GIF packer.
 
 ## Social Media Management
 
