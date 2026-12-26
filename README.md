@@ -162,6 +162,7 @@ _Turn your audience into income._
   - [Whop](https://whop.com/) - Marketplace for digital products, courses, coaching, and memberships.
 - Sponsorships
   - [Collabstr](https://collabstr.com/) - Creator marketplace for brand sponsorships, with vetted creator search and escrowed payouts.
+  - [Creator Sponsorship Rate Calculator](https://miracletools.studio/free/creator-sponsorship-rate-calculator/) - Price a brand deal from median views, CPM, engagement, and usage rights.
   - [Passionfruit](https://www.passionfroot.me/) - Manage sponsor inquiries and bookings.
   - [SponsorKit](https://github.com/antfu-collective/sponsorkit) - Generate sponsor images for your README or website.
 
