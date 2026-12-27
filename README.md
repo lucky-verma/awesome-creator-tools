@@ -93,6 +93,7 @@ _Recording, editing, hosting, and distribution for podcasters._
 - Enhancement
   - [Adobe Podcast](https://podcast.adobe.com/) - AI-powered noise removal and enhancement.
   - [Auphonic](https://auphonic.com/) - Automatic leveling and loudness normalization.
+  - [CleanVideoSound](https://cleanvideosound.com/) - Browser-based AI video background music and noise remover with local lossless MP4 remux (`-c:v copy`), free 30-second AI previews, and one-time pay-as-you-go minute packs (no subscription).
   - [Spleeter](https://github.com/deezer/spleeter) - Deezer's audio stem separator. Splits songs into vocals, drums, bass, and more.
   - [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui) - Isolate vocals from music using deep learning. Desktop GUI included.
 
