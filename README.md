@@ -136,7 +136,7 @@ _Understand your audience and track growth._
   - [TubeBuddy](https://www.tubebuddy.com/) - Browser extension for YouTube optimization and bulk tools.
   - [VidIQ](https://vidiq.com/) - YouTube analytics, keyword research, and competitor tracking.
   - [ViewStats](https://www.viewstats.com/) - YouTube trend discovery and outlier analysis, co-founded by MrBeast.
-- [XPilot](https://xpilot.one/en/) - X (Twitter) research hub with live trend boards, search builder, and character counter.
+  - [XPilot](https://xpilot.one/en/) - X (Twitter) research hub with live trend boards, search builder, and character counter.
 - Web Analytics
   - [Matomo](https://github.com/matomo-org/matomo) - Self-hosted analytics with full data ownership. Google Analytics replacement.
   - [Plausible Analytics](https://github.com/plausible/analytics) - Privacy-focused, lightweight web analytics. No cookies needed.
