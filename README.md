@@ -188,6 +188,7 @@ _Build an audience you own._
 - [Mautic](https://github.com/mautic/mautic) - Self-hosted marketing automation with email campaigns, segmentation, and workflows.
 - [Plunk](https://github.com/useplunk/plunk) - Open-source email platform with transactional, campaign, and automation features.
 - [Substack](https://substack.com/) - Newsletter platform with built-in monetization.
+- [substack-mcp](https://github.com/conorbronsdon/substack-mcp) - MCP server that drafts Substack posts, publishes Notes, and reads newsletter analytics.
 
 ## AI Content Tools
 
