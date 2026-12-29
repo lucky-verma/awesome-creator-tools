@@ -102,6 +102,7 @@ _Software and tools for Twitch, YouTube Live, and other platforms._
 
 - Streaming Software
   - [Meld Studio](https://meldstudio.co/) - Free streaming software with built-in alerts, chat overlay, and multi-streaming. No plugins needed.
+  - [MicDrop](https://github.com/maskarauder/MicDrop) - Send a phone mic to OBS on Windows over Wi-Fi using a separate virtual audio cable.
   - [OBS Studio](https://obsproject.com/) - The standard for streaming. Open-source, extensible, free.
   - [Owncast](https://github.com/owncast/owncast) - Self-hosted live streaming server with built-in chat and Fediverse integration.
   - [Streamlabs](https://streamlabs.com/) - OBS fork with built-in alerts, overlays, and themes.
