@@ -41,6 +41,7 @@ _Tools for recording, editing, and producing video content._
 - Browser-Based
   - [Clipchamp](https://clipchamp.com/) - Microsoft's browser editor with stock assets and templates.
   - [Kapwing](https://www.kapwing.com/) - Collaborative online editor with AI features.
+  - [KinoMatte](https://kinomatte.com) - Browser-based 4K60 ProRes 4444 transparent motion overlay renderer with 180° motion blur, 48kHz Foley, and CapCut/OBS export modes (freemium).
   - [OpenCut](https://github.com/OpenCut-app/OpenCut) - Open-source browser-based editor. Files never leave your machine.
   - [VEED.io](https://www.veed.io/) - Browser-based editor with auto-subtitles, AI avatars, and team collaboration.
 - Screen Recording
