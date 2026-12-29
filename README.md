@@ -77,6 +77,7 @@ _Recording, editing, hosting, and distribution for podcasters._
   - [Audacity](https://www.audacityteam.org/) - Open-source audio editor. Been around forever, still works great.
   - [Descript](https://www.descript.com/) - Edit audio and video by editing text. Includes transcription, filler word removal, and overdub.
   - [Riverside](https://riverside.com/) - High-quality remote recording with separate tracks per guest.
+  - [ScriptCut](https://scriptcut.io/) - Arrange interview quotes into an episode outline and export a timecoded cut sheet.
   - [Zencastr](https://zencastr.com/) - Remote podcast recording with free tier.
 - Hosting & Distribution
   - [Audiobookshelf](https://github.com/advplyr/audiobookshelf) - Self-host your podcast and audiobook library.
