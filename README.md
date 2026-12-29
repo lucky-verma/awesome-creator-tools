@@ -101,6 +101,7 @@ _Recording, editing, hosting, and distribution for podcasters._
 _Software and tools for Twitch, YouTube Live, and other platforms._
 
 - Streaming Software
+  - [aq studio](https://aq.chat/) - Create and preview AI stream overlays and alerts for free. Live use is paid after a trial.
   - [Meld Studio](https://meldstudio.co/) - Free streaming software with built-in alerts, chat overlay, and multi-streaming. No plugins needed.
   - [OBS Studio](https://obsproject.com/) - The standard for streaming. Open-source, extensible, free.
   - [Owncast](https://github.com/owncast/owncast) - Self-hosted live streaming server with built-in chat and Fediverse integration.
