@@ -106,6 +106,7 @@ _Software and tools for Twitch, YouTube Live, and other platforms._
   - [Owncast](https://github.com/owncast/owncast) - Self-hosted live streaming server with built-in chat and Fediverse integration.
   - [Streamlabs](https://streamlabs.com/) - OBS fork with built-in alerts, overlays, and themes.
   - [VDO.Ninja](https://vdo.ninja/) - Bring remote guests into your stream without downloads.
+  - [Voltura Lens](https://voltura.se/lens/) - Use two phones as separate cameras in OBS Studio without installing a mobile app.
 - Bots & Automation
   - [Bitfocus Companion](https://github.com/bitfocus/companion) - Turn a Stream Deck into a professional broadcast controller for a wide range of AV hardware and software.
   - [Nightbot](https://nightbot.tv/) - Cloud chat bot for moderation and commands.
