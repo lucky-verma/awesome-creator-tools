@@ -194,6 +194,7 @@ _Build an audience you own._
 _Automate parts of your workflow with AI._
 
 - Video
+  - [AlphaDrama](https://www.getalphadrama.com/ai-drama-generator) - Browser AI studio for vertical 9:16 drama series (3-view casting locks, 9-language lip-sync) and product video ads (80+ formats with label checks). Free starter credits; upfront quotes.
   - [Clips Kitty](https://github.com/ColinGPT9/clips-studio) - Open-source app that turns long videos and streams into captioned vertical clips on your own PC.
   - [HeyGen](https://www.heygen.com/) - AI avatar videos and video translation with lip-sync dubbing.
   - [Kling AI](https://kling.ai/) - Text-to-video with camera movement control, lip sync, and motion effects. Daily free credits.
