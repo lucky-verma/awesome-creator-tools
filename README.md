@@ -60,6 +60,7 @@ _Design tools for thumbnails, channel art, and social graphics._
 - [rembg](https://github.com/danielgatis/rembg) - Local background removal from the command line or Python. No upload, no per-image cost.
 - [Remove.bg](https://www.remove.bg/) - AI background removal for thumbnails.
 - [Unsplash](https://unsplash.com/) - Beautiful free stock photos, no attribution required.
+- [PicForge Social Media Image Sizes](https://getpicforge.com/social-media-image-sizes/?utm_source=github) - 24 placements labeled official vs consensus, plus local batch export of up to 12 cropped sizes; no sign-up or watermark.
 - [Upscayl](https://github.com/upscayl/upscayl) - AI image upscaler that runs locally. Rescues low-resolution stills for thumbnails.
 - AI Image Generation
   - [Adobe Firefly](https://firefly.adobe.com/) - AI image generator trained on licensed content. Built into Photoshop.
