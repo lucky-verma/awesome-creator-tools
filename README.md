@@ -61,6 +61,7 @@ _Design tools for thumbnails, channel art, and social graphics._
 - [Remove.bg](https://www.remove.bg/) - AI background removal for thumbnails.
 - [Unsplash](https://unsplash.com/) - Beautiful free stock photos, no attribution required.
 - [Upscayl](https://github.com/upscayl/upscayl) - AI image upscaler that runs locally. Rescues low-resolution stills for thumbnails.
+- [FreeAIClipping Video Thumbnail Maker](https://freeaiclipping.net/tools/video-thumbnail-maker) - Browser-local thumbnail maker that extracts sharp candidate frames from local MP4/MOV/WebM videos, overlays 16:9/9:16 safe zones, and exports under-2MB YouTube thumbnails with zero uploads.
 - AI Image Generation
   - [Adobe Firefly](https://firefly.adobe.com/) - AI image generator trained on licensed content. Built into Photoshop.
   - [FLUX](https://github.com/black-forest-labs/flux) - Open-weight AI image models from the original Stable Diffusion team. Run locally for free.
